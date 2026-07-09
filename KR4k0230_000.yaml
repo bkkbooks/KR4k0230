@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0230/kf/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 斯文變相清遁盧著目録第一回冷碧虛題詞憤時俗唐金鑒診病引經書第二回道義交挑丹充馬寶裕豐莊拆色掉龍洋第三回講陰陽怕逢彭抹布談理學轉薦魏書箱第四回蠢秀才浴所論文章呆知縣尸場看性理第五回老書生換名應鄉試大管帶戴鏡打洋槍第六回勒書價硬用蘆柴戥混煙癮苦騙膏火錢第七回李少爺執帖見倌人牛魔王敲門罵山長第八回巡齋舍魂消諸葛燈哭書墳淚盡天妃廟第九回講聖論牽涉閻羅王賦情詩推託西王母第十回激義憤痛上萬言書數恩仇冤沈一字獄
+  hash: sha256:82c3a86dc1177977176103e4d0e9c808c23df91f8b4f7ad252eea657fe6211e3
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0230_kf_000-h.1}
+metadata:
+  title: 斯文變相
+  edition:
+    short: kf
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0230.xml
+hash: sha256:87b936ee188174b9cbc818b5c090c285072bc93f6e1fe533e5f867bf9c4a2308
